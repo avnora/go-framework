@@ -1,4 +1,4 @@
-[![Avnora Logo](https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg)](https://github.com/avnora/go-framework)
+[<img alt="Avnora Logo" src="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg" width="220">](https://github.com/avnora/go-framework)
 
 ## About AvnoraGo
 
@@ -6,21 +6,21 @@
 
 AvnoraGo is a full-stack Go framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. AvnoraGo gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
 
-- [Simple, fast routing engine](https://github.com/avnora/go-framework/blob/main/DOCS.md#routing)
-- Expressive [request validation](https://github.com/avnora/go-framework/blob/main/DOCS.md#validation)
-- Multiple back-ends for [session](https://github.com/avnora/go-framework/blob/main/DOCS.md#sessions) and [cache](https://github.com/avnora/go-framework/blob/main/DOCS.md#cache) storage
-- Expressive, intuitive [database ORM](https://github.com/avnora/go-framework/blob/main/DOCS.md#models)
-- Database agnostic [schema migrations](https://github.com/avnora/go-framework/blob/main/DOCS.md#migrations)
-- [Robust background job processing](https://github.com/avnora/go-framework/blob/main/DOCS.md#queues)
-- [Concurrent task management](https://github.com/avnora/go-framework/blob/main/DOCS.md#tasks)
-- [Real-time event broadcasting](https://github.com/avnora/go-framework/blob/main/DOCS.md#broadcasting)
+- [Simple, fast routing engine](https://github.com/avnora/go-framework/blob/main/docs/routing.md)
+- Expressive [request validation](https://github.com/avnora/go-framework/blob/main/docs/validation.md)
+- Multiple back-ends for [session](https://github.com/avnora/go-framework/blob/main/docs/middleware.md) and [cache](https://github.com/avnora/go-framework/blob/main/docs/middleware.md) storage
+- Expressive, intuitive [database ORM](https://github.com/avnora/go-framework/blob/main/docs/models.md)
+- Database agnostic [schema migrations](https://github.com/avnora/go-framework/blob/main/docs/migrations.md)
+- [Robust background job processing](https://github.com/avnora/go-framework/blob/main/docs/queues.md)
+- [Concurrent task management](https://github.com/avnora/go-framework/blob/main/docs/api.md)
+- [Real-time event broadcasting](https://github.com/avnora/go-framework/blob/main/docs/api.md)
 - Modern full-stack frontend integration
 
 AvnoraGo is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation gives you a complete toolset required to build any application with which you are tasked.
 
 ## Learning AvnoraGo
 
-AvnoraGo has extensive and thorough [documentation](https://github.com/avnora/go-framework/blob/main/DOCS.md), making it a breeze to get started with the framework. If you're new to AvnoraGo, start with the [Quick Start](https://github.com/avnora/go-framework/blob/main/DOCS.md#quick-start).
+AvnoraGo has extensive and thorough [documentation](https://github.com/avnora/go-framework/blob/main/docs/README.md), making it a breeze to get started with the framework. If you're new to AvnoraGo, start with the [Quick Start](https://github.com/avnora/go-framework/blob/main/docs/quick-start.md).
 
 ## Contributing
 
