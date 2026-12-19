@@ -1,4 +1,4 @@
-<div align="center" style="padding: 24px 0;">
+<div align="center" style="margin: 48px 0 32px; padding: 48px 0 40px;">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
     <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
