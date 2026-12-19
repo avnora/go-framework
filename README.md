@@ -1,4 +1,4 @@
-[<img alt="Avnora Logo" src="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg" width="220">](https://github.com/avnora/go-framework)
+[<img alt="Avnora Logo" src="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/avnora-logo.svg" width="220">](https://github.com/avnora/go-framework)
 
 ## About AvnoraGo
 
