@@ -1,11 +1,11 @@
-<div align="center" style="margin: 24px 0 72px; padding: 0 0 40px;">
+<p align="center" style="margin: 64px 0 80px;">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
     <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
   </picture>
-</div>
+</p>
 
-<h2>About AvnoraGo</h2>
+## About AvnoraGo
 
 > **Note:** This repository contains the core code of the AvnoraGo framework. If you want to build an application using AvnoraGo, start with the [Quick Start](#quick-start).
 
